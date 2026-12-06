@@ -15,14 +15,15 @@ I'm Owen. I build things across **C++**, **TypeScript**, **AI** and **infrastruc
 
 ## Now
 
-**PrisX** is a small lab in Taiwan. Three projects, one standard: what I make is judged by the people who use it.
+**[PrisX](https://prisx.tech)** is a small lab in Taiwan; most of my work happens there. Three things take the rest of my time.
 
 - **[PrisX AI](https://prisx.tech)** — the research lab, and **Maiperatorinator**: a model family, MPR, that listens to a song and writes a maimai DX chart for it, note by note, placed for two hands. Charts are played before a metric is allowed to explain them. The [platform](https://platform.prisx.tech) puts that behind keys, quotas and a REST API.
 - **[PrismatiXEngine](https://github.com/PrisX/PrismatiXEngine)** — a visual-novel engine: `.pxstory` scripts and TSX screens compiled into Runtime IR, shipped with a native C++ player.
-- **[Illyaverse](https://github.com/Illyavrs/Illyaverse)** — a self-hosted osu! server for stable and lazer: a Next.js player site, Rust services, and a launcher, all in one deployment.
+- **[Miyoria](https://github.com/owenliu0924/Miyoria)** — an autonomous AI VTuber for Discord. She chats, joins voice, sings song requests, plays Minecraft and goes live, and decides what to do herself inside the guardrails you set. Early stage.
 
 ## Other work
 
+- **[Illyaverse](https://github.com/Illyavrs/Illyaverse)** — a self-hosted osu! server for stable and lazer: a Next.js player site, Rust services, and a launcher, all in one deployment.
 - **lolidactyl** — server management from my hosting days, built around the SHD Cloud ecosystem.
 - **Avocados-Intelligence** — model systems, tooling, and practical AI applications.
 - **SoraGram** — a Telegram AI chatbot in TypeScript (grammY, Vercel AI SDK, PostgreSQL, Drizzle).
